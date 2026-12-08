@@ -13,7 +13,7 @@ const poiretOne = localFont({
 })
 
 export const metadata: Metadata = {
-  title: "Dissolve Your Worries — a quiet place to let go",
+  title: "Dissolve Your Worries. A quiet place to let go",
   description:
     "Feeling anxious or stuck in your head? Write or say what's bothering you, watch it dissolve, then take a slow breath. Nothing is saved.",
   applicationName: "Dissolve Your Worries",
