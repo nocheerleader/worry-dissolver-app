@@ -3,75 +3,51 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Day: misty sage paper, deep teal ink. One hue family keeps the page calm. */
 :root {
-  --background: #ffffff;
-  --foreground: #374151;
-  --card: #f8fafc;
-  --card-foreground: #1f2937;
-  --popover: #ffffff;
-  --popover-foreground: #374151;
-  --primary: #374151;
-  --primary-foreground: #ffffff;
-  --secondary: #6366f1;
-  --secondary-foreground: #ffffff;
-  --muted: #f8fafc;
-  --muted-foreground: #1f2937;
-  --accent: #6366f1;
-  --accent-foreground: #ffffff;
-  --destructive: #dc2626;
-  --destructive-foreground: #ffffff;
-  --border: #e5e7eb;
-  --input: #f8fafc;
-  --ring: rgba(99, 102, 241, 0.5);
-  --chart-1: #6366f1;
-  --chart-2: #a5b4fc;
-  --chart-3: #e0e7ff;
-  --chart-4: #c7d2fe;
-  --chart-5: #f3f4f6;
-  --radius: 0.5rem;
-  --sidebar: #ffffff;
-  --sidebar-foreground: #1f2937;
-  --sidebar-primary: #f8fafc;
-  --sidebar-primary-foreground: #374151;
-  --sidebar-accent: #6366f1;
-  --sidebar-accent-foreground: #ffffff;
-  --sidebar-border: #e5e7eb;
-  --sidebar-ring: rgba(99, 102, 241, 0.5);
+  --background: #f1f5f4;
+  --foreground: #23393a;
+  --card: #fbfcfc;
+  --card-foreground: #23393a;
+  --popover: #fbfcfc;
+  --popover-foreground: #23393a;
+  --primary: #2c6b6a;
+  --primary-foreground: #fbfcfc;
+  --secondary: #e3ecea;
+  --secondary-foreground: #23393a;
+  --muted: #e3ecea;
+  --muted-foreground: #586e6d;
+  --accent: #a8cdc9;
+  --accent-foreground: #23393a;
+  --destructive: #b4463c;
+  --destructive-foreground: #fbfcfc;
+  --border: #d9e3e1;
+  --input: #d9e3e1;
+  --ring: #2c6b6a;
+  --radius: 1rem;
 }
 
+/* Dusk: for the 2am worries. Low glare, same teal family. */
 .dark {
-  --background: #1f2937;
-  --foreground: #f8fafc;
-  --card: #374151;
-  --card-foreground: #f8fafc;
-  --popover: #374151;
-  --popover-foreground: #f8fafc;
-  --primary: #f8fafc;
-  --primary-foreground: #1f2937;
-  --secondary: #6366f1;
-  --secondary-foreground: #ffffff;
-  --muted: #374151;
-  --muted-foreground: #9ca3af;
-  --accent: #6366f1;
-  --accent-foreground: #ffffff;
-  --destructive: #dc2626;
-  --destructive-foreground: #ffffff;
-  --border: #4b5563;
-  --input: #374151;
-  --ring: rgba(99, 102, 241, 0.5);
-  --chart-1: #6366f1;
-  --chart-2: #a5b4fc;
-  --chart-3: #e0e7ff;
-  --chart-4: #c7d2fe;
-  --chart-5: #f3f4f6;
-  --sidebar: #1f2937;
-  --sidebar-foreground: #f8fafc;
-  --sidebar-primary: #374151;
-  --sidebar-primary-foreground: #f8fafc;
-  --sidebar-accent: #6366f1;
-  --sidebar-accent-foreground: #ffffff;
-  --sidebar-border: #4b5563;
-  --sidebar-ring: rgba(99, 102, 241, 0.5);
+  --background: #122020;
+  --foreground: #e2ebe9;
+  --card: #192b2a;
+  --card-foreground: #e2ebe9;
+  --popover: #192b2a;
+  --popover-foreground: #e2ebe9;
+  --primary: #86bdb8;
+  --primary-foreground: #102120;
+  --secondary: #213634;
+  --secondary-foreground: #e2ebe9;
+  --muted: #213634;
+  --muted-foreground: #9fb3b0;
+  --accent: #3f6b68;
+  --accent-foreground: #e2ebe9;
+  --destructive: #e07a6f;
+  --destructive-foreground: #102120;
+  --border: #29403e;
+  --input: #29403e;
+  --ring: #86bdb8;
 }
 
 @theme inline {
@@ -94,24 +70,14 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --color-chart-1: var(--chart-1);
-  --color-chart-2: var(--chart-2);
-  --color-chart-3: var(--chart-3);
-  --color-chart-4: var(--chart-4);
-  --color-chart-5: var(--chart-5);
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 8px);
+  --radius-md: calc(var(--radius) - 4px);
   --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-  --color-sidebar: var(--sidebar);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-ring: var(--sidebar-ring);
-  --font-sans: var(--font-poiret); /* added custom PoiretOne font definition */
+  --radius-xl: calc(var(--radius) + 8px);
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  /* Poiret One is the one signature element, so it is kept to the headline only. */
+  --font-display: var(--font-poiret), var(--font-geist-sans), sans-serif;
 }
 
 @layer base {
@@ -119,36 +85,66 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans antialiased;
   }
 }
 
-/* Custom styles for particle animation */
+/* Breathing orb: the component sets transition-duration per phase so it grows and shrinks like a lung. */
+.breath-orb {
+  transform: scale(0.7);
+  transition: transform 4s cubic-bezier(0.45, 0, 0.55, 1);
+}
+
+.breath-orb[data-phase="in"],
+.breath-orb[data-phase="hold"] {
+  transform: scale(1.25);
+}
+
+/* Floating letters for the "let it go" moment. */
 .particle {
   position: absolute;
   pointer-events: none;
-  font-size: inherit;
-  font-family: inherit;
-  color: #6366f1;
-  opacity: 1;
-  z-index: 1000;
+  color: var(--primary);
+  white-space: pre;
+  z-index: 40;
+  will-change: transform, opacity, filter;
 }
 
 .particle-animate {
-  animation: float-away 2s ease-out forwards;
+  animation: float-away 2.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 @keyframes float-away {
   0% {
     opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-  50% {
-    opacity: 0.8;
-    transform: translateY(-50px) scale(1.1);
+    transform: translate(0, 0);
+    filter: blur(0);
   }
   100% {
     opacity: 0;
-    transform: translateY(-120px) scale(0.8);
+    transform: translate(var(--drift, 0px), -140px);
+    filter: blur(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .breath-orb,
+  .breath-orb[data-phase] {
+    transform: none;
+    transition: opacity 1s ease;
+  }
+
+  .breath-orb[data-phase="out"] {
+    opacity: 0.6;
+  }
+
+  .particle-animate {
+    animation: fade-out 0.8s ease forwards;
+  }
+
+  @keyframes fade-out {
+    to {
+      opacity: 0;
+    }
   }
 }
