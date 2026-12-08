@@ -89,7 +89,7 @@
   }
 }
 
-/* Breathing orb: the transition length matches each breath phase (4s) so it grows like a lung. */
+/* Breathing orb: the component sets transition-duration per phase so it grows and shrinks like a lung. */
 .breath-orb {
   transform: scale(0.7);
   transition: transform 4s cubic-bezier(0.45, 0, 0.55, 1);

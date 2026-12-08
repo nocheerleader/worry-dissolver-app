@@ -12,7 +12,7 @@ export function WorryDissolver() {
   const [isDissolving, setIsDissolving] = useState(false)
   const textareaRef = useRef<HTMLTextAreaElement>(null)
   const containerRef = useRef<HTMLDivElement>(null)
-  const { phase, startBreathing } = useBreathing()
+  const { phase, breath, startBreathing, stopBreathing } = useBreathing()
   const speech = useSpeechInput(text, setText)
 
   const letItGo = () => {
@@ -58,7 +58,7 @@ export function WorryDissolver() {
         <p className="text-sm text-muted-foreground">{"nothing is saved. it's just for you."}</p>
       </div>
 
-      <BreathingOverlay phase={phase} />
+      <BreathingOverlay phase={phase} breath={breath} onStop={stopBreathing} />
     </div>
   )
 }
