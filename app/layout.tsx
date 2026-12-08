@@ -23,17 +23,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={poiretOne.variable}>
-      <head>
-        <style>{`
-html {
-  font-family: ${GeistSans.style.fontFamily};
-  --font-sans: ${GeistSans.variable};
-  --font-mono: ${GeistMono.variable};
-  --font-poiret: ${poiretOne.style.fontFamily};
-}
-        `}</style>
-      </head>
+    <html lang="en" className={`${GeistSans.className} ${GeistMono.variable} ${poiretOne.variable} bg-background`}>
       <body>{children}</body>
     </html>
   )

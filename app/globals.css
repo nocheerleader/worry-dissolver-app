@@ -37,7 +37,6 @@
   --sidebar-accent-foreground: #ffffff;
   --sidebar-border: #e5e7eb;
   --sidebar-ring: rgba(99, 102, 241, 0.5);
-  --font-poiret: "Poiret One", cursive; /* added custom PoiretOne font definition */
 }
 
 .dark {
